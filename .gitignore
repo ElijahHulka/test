@@ -1,0 +1,6 @@
+__pycache__/
+_site/
+.vscode/
+
+# lectrace
+.lectrace_cache.json
